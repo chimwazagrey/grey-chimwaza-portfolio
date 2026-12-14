@@ -1,0 +1,496 @@
+```css
+/* General page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #071426,
+        #38bdf8 50%,
+        #102a50
+    );
+    color: white;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header */
+
+header {
+    background-color: #1f2037;
+    padding: 20px;
+}
+
+header h2 {
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Home section */
+
+#home {
+    background-color: transparent;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 40px;
+    color: #00cc44;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    font-size: 24px;
+    color: #bfdbfe;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 18px;
+    color: #e2e8f0;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    width: 180px;
+}
+
+#home a:hover {
+    background-color: #1d4ed8;
+}
+
+/* About section */
+
+#about {
+    background-color: rgba(7, 20, 38, 0.55);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#about h2,
+#skills h2,
+#projects h2,
+#education h2,
+#certifications h2,
+#contact h2 {
+    font-size: 32px;
+    color: #bfdbfe;
+    margin-bottom: 20px;
+}
+
+#about p {
+    font-size: 17px;
+    color: #e2e8f0;
+    max-width: 800px;
+    margin: 0 auto 15px;
+}
+
+/* Skills section */
+
+#skills {
+    background-color: rgba(7, 20, 38, 0.35);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#skills ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+#skills li {
+    background-color: #1f2937;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* Projects section */
+
+#projects {
+    background-color: rgba(7, 20, 38, 0.55);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#projects > p {
+    font-size: 17px;
+    color: #e2e8f0;
+    margin-bottom: 25px;
+}
+
+.project {
+    background-color: rgba(255, 255, 255, 0.10);
+    padding: 25px;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* Project screenshot */
+
+.project-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto 0;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.project-image:hover {
+    transform: scale(1.02);
+}
+
+.project h3 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.project p {
+    font-size: 16px;
+    color: #e2e8f0;
+    margin-bottom: 12px;
+}
+
+.project a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.project a:hover {
+    background-color: #1d4ed8;
+}
+
+/* Education section */
+
+#education {
+    background-color: rgba(7, 20, 38, 0.35);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.education-item {
+    background-color: rgba(255, 255, 255, 0.10);
+    padding: 25px;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+}
+
+.education-item h3 {
+    font-size: 22px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.education-item p {
+    font-size: 16px;
+    color: #e2e8f0;
+    margin-bottom: 10px;
+}
+
+/* Certifications section */
+
+#certifications {
+    background-color: rgba(7, 20, 38, 0.55);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#certifications p {
+    font-size: 17px;
+    color: #e2e8f0;
+    max-width: 800px;
+    margin: 0 auto 15px;
+}
+
+/* Contact section */
+
+#contact {
+    background-color: rgba(7, 20, 38, 0.35);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact p {
+    font-size: 17px;
+    color: #e2e8f0;
+    margin-bottom: 15px;
+}
+
+#contact a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Contact buttons */
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-links a {
+    display: inline-block;
+    flex: 0 1 160px;
+    max-width: 100%;
+    padding: 12px;
+    background-color: #24292f;
+    color: white;
+    border: 2px solid #38bdf8;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.contact-links a:hover {
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1f2037;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    nav ul li {
+        font-size: 14px;
+    }
+
+    #home {
+        padding: 50px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    #home a {
+        width: 180px;
+        max-width: 100%;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #education,
+    #certifications,
+    #contact {
+        padding: 40px 15px;
+    }
+
+    #about h2,
+    #skills h2,
+    #projects h2,
+    #education h2,
+    #certifications h2,
+    #contact h2 {
+        font-size: 26px;
+    }
+
+    #about p,
+    #certifications p,
+    #contact p {
+        font-size: 15px;
+    }
+
+    #skills li {
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    .project {
+        padding: 18px;
+    }
+
+    .project p,
+    .education-item p {
+        font-size: 14px;
+    }
+
+    .project h3 {
+        font-size: 20px;
+    }
+
+    .education-item {
+        padding: 18px;
+    }
+
+    .education-item h3 {
+        font-size: 19px;
+    }
+
+    .contact-links {
+        gap: 12px;
+    }
+
+    .contact-links a {
+        flex-basis: 140px;
+    }
+}
+
+/* Fire glow animation - reserved for future use */
+
+@keyframes fire-glow {
+    0% {
+        text-shadow:
+            0 0 5px #ff4500,
+            0 0 10px #ff8c00,
+            0 0 20px #ff4500;
+    }
+
+    50% {
+        text-shadow:
+            0 0 10px #ffff00,
+            0 0 20px #ff4500,
+            0 0 30px #ff0000;
+    }
+
+    100% {
+        text-shadow:
+            0 0 5px #ff4500,
+            0 0 10px #ff8c00,
+            0 0 20px #ff4500;
+    }
+}
+
+/* Dark Mode button */
+
+#themeButton {
+    background-color: #222;
+    color: white;
+    padding: 10px 18px;
+    border: 2px solid white;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Dark Mode appearance */
+
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode main section {
+    background: #1e1e1e;
+    color: white;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode nav a {
+    color: white;
+}
+
+body.dark-mode #themeButton {
+    background: white;
+    color: #121212;
+    border-color: #121212;
+}
